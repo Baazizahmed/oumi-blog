@@ -1,5 +1,3 @@
-version: "3.8"
-
 services:
   # Service PHP
   app:
@@ -37,8 +35,8 @@ services:
       - "33066:3306"
     networks:
       - oumi_blog_net
-    
-     # AJOUTE CE BLOC CI-DESSOUS
+
+      # AJOUTE CE BLOC CI-DESSOUS
   adminer:
     image: adminer
     restart: always
